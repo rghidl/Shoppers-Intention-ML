@@ -27,7 +27,7 @@ Shoppers-Intention-ML/
 │   ├── stage1_eda_preprocessing.ipynb     
 │   ├── stage2_splitting_traditional_ml.ipynb   # splitting, RF & SVM tuning, cross-validation
 │   ├── stage3_neural_network.ipynb             # neural network, tuning, training vs validation curves
-│   └──   
+│   └── Shoppers_Intention_ML_full.ipynb  
 ├── plots/
 │   ├── fig1_target_distribution.png
 │   ├── fig2_correlation_matrix.png
